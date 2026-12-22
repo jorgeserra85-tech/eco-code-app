@@ -21,7 +21,7 @@ import java.net.URL
 
 /** Atualização da app: vê a versão publicada no GitHub, descarrega o APK e abre o instalador. */
 object Updater {
-    private const val BASE = "https://github.com/jorgeserra85-tech/-iptv-player/releases/download/app"
+    private const val BASE = "https://github.com/jorgeserra85-tech/eco-code-app/releases/download/app"
     private const val VERSION_URL = "$BASE/version.json"
     const val APK_URL = "$BASE/eco_player.apk"
 
