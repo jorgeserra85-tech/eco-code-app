@@ -27,11 +27,14 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleRelease --no-daemon
 
+      - name: Renomear APK
+        run: cp app/build/outputs/apk/release/*.apk eco_player.apk
+
       - name: Publicar na Release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: app
           name: eco_player (ativação por código)
-          files: app/build/outputs/apk/release/*.apk
+          files: eco_player.apk
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
