@@ -15,7 +15,6 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - uses: android-actions/setup-android@v3
 
       - name: Preparar a chave de assinatura
         run: echo "${{ secrets.ECO_KEYSTORE_B64 }}" | base64 -d > "$RUNNER_TEMP/eco.keystore"
