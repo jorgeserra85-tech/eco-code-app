@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+    <ImageView android:id="@+id/backdrop" android:layout_width="match_parent" android:layout_height="280dp"
+        android:scaleType="centerCrop" android:alpha="0.30" android:importantForAccessibility="no"/>
+    <View android:layout_width="match_parent" android:layout_height="280dp" android:background="@drawable/backdrop_fade"/>
+    <ScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+            <Button android:id="@+id/backBtn" android:layout_width="wrap_content" android:layout_height="40dp"
+                android:background="@drawable/button_bg" android:text="‹ VOLTAR" android:textColor="#08150F"
+                android:textStyle="bold" android:paddingHorizontal="14dp" android:stateListAnimator="@null"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginTop="14dp">
+                <pt.iptv.player.PosterView android:id="@+id/cover" android:layout_width="140dp"
+                    android:layout_height="wrap_content" android:scaleType="centerCrop"
+                    android:background="@drawable/poster_placeholder"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+                    <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:textColor="#FFFFFF" android:textSize="21sp" android:textStyle="bold"/>
+                    <TextView android:id="@+id/meta" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:textColor="#C8E6D6" android:textSize="13sp" android:layout_marginTop="6dp"/>
+                    <TextView android:id="@+id/genre" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:textColor="#3DDC97" android:textSize="13sp" android:layout_marginTop="4dp"/>
+                    <Button android:id="@+id/playBtn" android:layout_width="match_parent" android:layout_height="50dp"
+                        android:layout_marginTop="14dp" android:background="@drawable/button_bg"
+                        android:text="▶  VER FILME" android:textColor="#08150F" android:textStyle="bold"
+                        android:textSize="16sp" android:stateListAnimator="@null" android:visibility="gone"/>
+                    <Button android:id="@+id/favBtn" android:layout_width="match_parent" android:layout_height="44dp"
+                        android:layout_marginTop="8dp" android:background="@drawable/chip_bg"
+                        android:text="☆  ADICIONAR AOS FAVORITOS" android:textColor="#FFD54F" android:textStyle="bold"
+                        android:textSize="13sp" android:stateListAnimator="@null"/>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:id="@+id/plot" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textColor="#ECEFF1" android:textSize="15sp" android:layout_marginTop="16dp"
+                android:lineSpacingExtra="3dp"/>
+            <TextView android:id="@+id/credits" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textColor="#9DBFAE" android:textSize="13sp" android:layout_marginTop="10dp"/>
+            <ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:indeterminate="true" android:layout_marginTop="12dp"/>
+            <TextView android:id="@+id/seasonsTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="TEMPORADAS" android:textColor="#9DBFAE" android:textSize="12sp" android:letterSpacing="0.08"
+                android:layout_marginTop="18dp" android:visibility="gone"/>
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:scrollbars="none" android:layout_marginTop="6dp">
+                <LinearLayout android:id="@+id/seasonsBox" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:orientation="horizontal"/>
+            </HorizontalScrollView>
+            <LinearLayout android:id="@+id/episodesBox" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="8dp"/>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

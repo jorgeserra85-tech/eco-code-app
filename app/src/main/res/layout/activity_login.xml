@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/rays" android:scaleType="fitXY" android:importantForAccessibility="no"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:fillViewport="true">
+    <LinearLayout android:id="@+id/loginRoot" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center"
+        android:paddingVertical="32dp">
+
+        <LinearLayout android:id="@+id/card" android:layout_width="380dp" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg"
+            android:paddingHorizontal="28dp" android:paddingTop="24dp" android:paddingBottom="28dp">
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Introduza os seus dados de acesso" android:gravity="center"
+                android:textColor="#FFFFFF" android:textSize="19sp" android:textStyle="bold"
+                android:paddingBottom="4dp"/>
+
+            <FrameLayout style="@style/LoginField" android:paddingStart="8dp" android:paddingEnd="8dp"
+                android:addStatesFromChildren="true">
+                <Spinner android:id="@+id/providerSpinner" android:layout_width="match_parent"
+                    android:layout_height="match_parent" android:background="@null"
+                    android:popupBackground="#11261C"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_gravity="end|center_vertical" android:text="▾"
+                    android:textColor="#C8E6D6" android:textSize="18sp" android:paddingEnd="6dp"/>
+            </FrameLayout>
+
+            <AutoCompleteTextView android:id="@+id/userInput" style="@style/LoginField"
+                android:hint="Utilizador" android:inputType="text" android:imeOptions="actionNext"
+                android:completionThreshold="1" android:popupBackground="#11261C"
+                android:dropDownVerticalOffset="2dp"/>
+
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <EditText android:id="@+id/passInput" style="@style/LoginField"
+                    android:hint="Palavra-passe" android:inputType="textPassword" android:imeOptions="actionGo"
+                    android:paddingEnd="52dp"/>
+                <ImageView android:id="@+id/eyeBtn" android:layout_width="48dp" android:layout_height="52dp"
+                    android:layout_gravity="end|bottom" android:padding="12dp"
+                    android:src="@drawable/ic_eye" android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Mostrar palavra-passe" android:focusable="true" android:clickable="true"/>
+            </FrameLayout>
+
+            <Button android:id="@+id/loginBtn" android:layout_width="match_parent" android:layout_height="54dp"
+                android:layout_marginTop="22dp" android:background="@drawable/button_bg"
+                android:text="ENTRAR" android:textColor="#08150F" android:textSize="20sp"
+                android:textStyle="bold" android:stateListAnimator="@null"/>
+
+            <ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:indeterminate="true" android:visibility="gone" android:layout_marginTop="8dp"/>
+
+            <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:textColor="#FFD0D0" android:textSize="14sp"
+                android:paddingTop="10dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/side" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="vertical" android:gravity="center_horizontal">
+        <TextView android:id="@+id/profilesTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="ENTRAR COM UM PERFIL GUARDADO" android:textColor="#C8E6D6" android:textSize="12sp"
+            android:letterSpacing="0.08" android:layout_marginTop="24dp" android:visibility="gone"/>
+        <LinearLayout android:id="@+id/profilesBox" android:layout_width="380dp"
+            android:layout_height="wrap_content" android:orientation="vertical"/>
+        <CheckBox android:id="@+id/autoLogin" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:text="Entrar automaticamente no último perfil"
+            android:textColor="#C8E6D6" android:textSize="14sp" android:buttonTint="#3DDC97"
+            android:background="@drawable/chip_bg" android:paddingEnd="12dp"/>
+        <TextView android:id="@+id/version" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:textColor="#9DBFAE" android:textSize="12sp"/>
+        <Button android:id="@+id/updateBtn" android:layout_width="wrap_content" android:layout_height="42dp"
+            android:layout_marginTop="8dp" android:background="@drawable/button_bg" android:paddingHorizontal="18dp"
+            android:text="⟳  ATUALIZAR APP" android:textColor="#08150F" android:textStyle="bold" android:textSize="13sp"
+            android:stateListAnimator="@null"/>
+        </LinearLayout>
+    </LinearLayout>
+    </ScrollView>
+</FrameLayout>

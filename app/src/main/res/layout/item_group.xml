@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/groupName"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:minHeight="@dimen/row_min" android:gravity="center_vertical"
+    android:background="@drawable/group_bg" android:duplicateParentState="false"
+    android:paddingHorizontal="10dp" android:paddingVertical="8dp"
+    android:textColor="@color/group_text" android:textSize="@dimen/t_group"
+    android:maxLines="2" android:ellipsize="end"/>

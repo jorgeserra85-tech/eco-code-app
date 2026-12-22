@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="10dp" android:background="@drawable/bg_gradient">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <Button android:id="@+id/backBtn" android:layout_width="wrap_content" android:layout_height="44dp"
+            android:background="@drawable/button_bg" android:text="‹ VOLTAR" android:textColor="#08150F"
+            android:textStyle="bold" android:paddingHorizontal="14dp" android:stateListAnimator="@null"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:layout_marginStart="12dp">
+            <TextView android:id="@+id/title" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="📅 Guia TV" android:textColor="@color/accent" android:textSize="20sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/sub" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/muted" android:textSize="12sp"
+                android:text="OK = ver canal · ➡ = guia completo do canal"/>
+        </LinearLayout>
+    </LinearLayout>
+    <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:layout_marginTop="8dp"
+        android:listSelector="@drawable/list_selector" android:drawSelectorOnTop="true"
+        android:divider="@android:color/transparent" android:dividerHeight="5dp"/>
+</LinearLayout>

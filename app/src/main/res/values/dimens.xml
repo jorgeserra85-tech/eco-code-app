@@ -1,0 +1,12 @@
+<resources>
+    <dimen name="t_channel">15sp</dimen>
+    <dimen name="t_group">14sp</dimen>
+    <dimen name="t_overlay">16sp</dimen>
+    <dimen name="t_poster">13sp</dimen>
+    <dimen name="t_epg">16sp</dimen>
+    <dimen name="logo_w">44dp</dimen>
+    <dimen name="logo_h">32dp</dimen>
+    <dimen name="row_min">48dp</dimen>
+    <dimen name="num_w">34dp</dimen>
+    <dimen name="poster_w">112dp</dimen>
+</resources>

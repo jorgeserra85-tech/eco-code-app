@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:background="@drawable/item_bg" android:padding="10dp">
+    <TextView android:id="@+id/epgDay" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#3DDC97" android:textSize="15sp" android:textStyle="bold"
+        android:paddingBottom="6dp" android:visibility="gone"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/time" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:textColor="@color/muted" android:textSize="12sp"/>
+        <TextView android:id="@+id/tag" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:background="@drawable/badge_bg" android:paddingHorizontal="6dp" android:paddingVertical="2dp"
+            android:textColor="#3DDC97" android:textSize="11sp" android:textStyle="bold"/>
+    </LinearLayout>
+    <TextView android:id="@+id/ptitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@color/text" android:textSize="@dimen/t_epg" android:textStyle="bold" android:paddingTop="2dp"/>
+    <TextView android:id="@+id/pdesc" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@color/muted" android:textSize="13sp" android:maxLines="2" android:ellipsize="end"/>
+</LinearLayout>

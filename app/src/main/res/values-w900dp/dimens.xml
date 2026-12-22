@@ -1,0 +1,13 @@
+<!-- Ecrãs grandes (TV / box): letras maiores -->
+<resources>
+    <dimen name="t_channel">22sp</dimen>
+    <dimen name="t_group">20sp</dimen>
+    <dimen name="t_overlay">22sp</dimen>
+    <dimen name="t_poster">17sp</dimen>
+    <dimen name="t_epg">20sp</dimen>
+    <dimen name="logo_w">64dp</dimen>
+    <dimen name="logo_h">46dp</dimen>
+    <dimen name="row_min">60dp</dimen>
+    <dimen name="num_w">60dp</dimen>
+    <dimen name="poster_w">150dp</dimen>
+</resources>

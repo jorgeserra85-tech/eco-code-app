@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:background="@drawable/chip_bg" android:paddingStart="16dp" android:paddingEnd="6dp"
+    android:paddingVertical="10dp" android:layout_marginTop="8dp"
+    android:focusable="true" android:clickable="true">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="▶" android:textColor="#3DDC97" android:textSize="16sp" android:paddingEnd="12dp"/>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/pName" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/pUser" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#C8E6D6" android:textSize="13sp"/>
+    </LinearLayout>
+    <TextView android:id="@+id/pDelete" android:layout_width="44dp" android:layout_height="44dp"
+        android:gravity="center" android:text="✕" android:textColor="#C8E6D6" android:textSize="18sp"
+        android:focusable="true" android:clickable="true" android:background="@drawable/chip_bg"/>
+</LinearLayout>

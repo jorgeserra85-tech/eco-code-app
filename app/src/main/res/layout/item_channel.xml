@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:background="@drawable/item_bg" android:paddingVertical="8dp"
+    android:paddingStart="8dp" android:paddingEnd="4dp">
+    <TextView android:id="@+id/num" android:layout_width="@dimen/num_w" android:layout_height="wrap_content"
+        android:gravity="end" android:layout_marginEnd="10dp" android:textColor="#9DBFAE"
+        android:textSize="@dimen/t_channel" android:textStyle="bold" android:maxLines="1"/>
+    <ImageView android:id="@+id/logo" android:layout_width="@dimen/logo_w" android:layout_height="@dimen/logo_h"
+        android:scaleType="fitCenter" android:layout_marginEnd="8dp"/>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/text" android:textSize="@dimen/t_channel" android:maxLines="2" android:ellipsize="end"/>
+        <TextView android:id="@+id/rec" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="● GRAVAÇÕES" android:textColor="#3DDC97" android:textSize="10sp"
+            android:visibility="gone"/>
+    </LinearLayout>
+    <TextView android:id="@+id/favBtn" android:layout_width="40dp" android:layout_height="36dp"
+        android:gravity="center" android:text="☆" android:textColor="#FFD54F" android:textSize="20sp"
+        android:focusable="false" android:focusableInTouchMode="false"/>
+    <TextView android:id="@+id/guideBtn" android:layout_width="wrap_content" android:layout_height="36dp"
+        android:gravity="center" android:paddingHorizontal="8dp" android:layout_marginStart="4dp"
+        android:background="@drawable/badge_bg" android:text="GUIA ›"
+        android:textColor="#3DDC97" android:textSize="11sp" android:textStyle="bold"
+        android:focusable="false" android:focusableInTouchMode="false"/>
+</LinearLayout>
